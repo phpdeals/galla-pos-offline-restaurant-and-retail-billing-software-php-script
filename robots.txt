@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://phpdeals.github.io/galla-pos-offline-restaurant-and-retail-billing-software-php-script/sitemap.xml
